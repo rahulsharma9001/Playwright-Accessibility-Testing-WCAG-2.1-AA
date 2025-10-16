@@ -1,0 +1,21 @@
+{
+  "name": "playwright-accessibility",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "prepare": "npx playwright install --with-deps",
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "show-report": "npx playwright show-report",
+    "baseline:generate": "node ./scripts/generate-baseline.js",
+    "baseline:compare": "node ./scripts/compare-baseline.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
+    "@playwright/test": "^1.56.0"
+  }
+}

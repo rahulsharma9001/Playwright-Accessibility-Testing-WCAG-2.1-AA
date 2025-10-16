@@ -1,0 +1,835 @@
+{
+  "homepageaccessibility-Acce-e30ec-us-accessibility-violations/accessibility-report.json": [
+    {
+      "id": "aria-allowed-attr",
+      "impact": "critical",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2"
+      ],
+      "description": "Ensure an element's role supports its ARIA attributes",
+      "help": "Elements must only use supported ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-allowed-attr?application=playwright",
+      "nodes": [
+        {
+          "any": [],
+          "all": [
+            {
+              "id": "aria-allowed-attr",
+              "data": [
+                "aria-selected=\"false\""
+              ],
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "ARIA attribute is not allowed: aria-selected=\"false\""
+            }
+          ],
+          "none": [],
+          "impact": "critical",
+          "html": "<a class=\"nav-link dropdown-toggle\" href=\"#\" role=\"button\" data-bs-toggle=\"dropdown\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-selected=\"false\">\n\t\t\t\t\t\t\teB2B\n\t\t\t\t\t\t</a>",
+          "target": [
+            ".top-menu > .text-end.m-0.p-0 > .nav-item.dropdown > .nav-link.dropdown-toggle[href=\"#\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+        },
+        {
+          "any": [],
+          "all": [
+            {
+              "id": "aria-allowed-attr",
+              "data": [
+                "aria-selected=\"false\""
+              ],
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "ARIA attribute is not allowed: aria-selected=\"false\""
+            }
+          ],
+          "none": [],
+          "impact": "critical",
+          "html": "<a class=\"nav-link dropdown-toggle item\" href=\"#\" role=\"button\" data-bs-toggle=\"dropdown\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-selected=\"false\">About\n\t\t\t\t\t</a>",
+          "target": [
+            ".nav-item.dropdown.position-static:nth-child(1) > .nav-link.dropdown-toggle[href=\"#\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+        },
+        {
+          "any": [],
+          "all": [
+            {
+              "id": "aria-allowed-attr",
+              "data": [
+                "aria-selected=\"false\""
+              ],
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "ARIA attribute is not allowed: aria-selected=\"false\""
+            }
+          ],
+          "none": [],
+          "impact": "critical",
+          "html": "<a class=\"nav-link dropdown-toggle item\" href=\"#\" role=\"button\" data-bs-toggle=\"dropdown\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-selected=\"false\">Businesses\n\t\t\t\t\t</a>",
+          "target": [
+            ".nav-item.dropdown.position-static:nth-child(2) > .nav-link.dropdown-toggle[href=\"#\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+        },
+        {
+          "any": [],
+          "all": [
+            {
+              "id": "aria-allowed-attr",
+              "data": [
+                "aria-selected=\"false\""
+              ],
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "ARIA attribute is not allowed: aria-selected=\"false\""
+            }
+          ],
+          "none": [],
+          "impact": "critical",
+          "html": "<a class=\"nav-link dropdown-toggle item\" href=\"#\" role=\"button\" data-bs-toggle=\"dropdown\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-selected=\"false\">Sustainability\n\t\t\t\t\t</a>",
+          "target": [
+            ".nav-item.dropdown.position-static:nth-child(3) > .nav-link.dropdown-toggle[href=\"#\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+        },
+        {
+          "any": [],
+          "all": [
+            {
+              "id": "aria-allowed-attr",
+              "data": [
+                "aria-selected=\"false\""
+              ],
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "ARIA attribute is not allowed: aria-selected=\"false\""
+            }
+          ],
+          "none": [],
+          "impact": "critical",
+          "html": "<a class=\"nav-link dropdown-toggle item\" href=\"#\" role=\"button\" data-bs-toggle=\"dropdown\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-selected=\"false\">Investors\n\t\t\t\t\t</a>",
+          "target": [
+            ".nav-item.dropdown.position-static:nth-child(4) > .nav-link.dropdown-toggle[href=\"#\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+        },
+        {
+          "any": [],
+          "all": [
+            {
+              "id": "aria-allowed-attr",
+              "data": [
+                "aria-selected=\"false\""
+              ],
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "ARIA attribute is not allowed: aria-selected=\"false\""
+            }
+          ],
+          "none": [],
+          "impact": "critical",
+          "html": "<a class=\"nav-link dropdown-toggle item\" href=\"#\" role=\"button\" data-bs-toggle=\"dropdown\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-selected=\"false\">Careers\n\t\t\t\t\t</a>",
+          "target": [
+            ".nav-item.dropdown.position-static:nth-child(5) > .nav-link.dropdown-toggle[href=\"#\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+        },
+        {
+          "any": [],
+          "all": [
+            {
+              "id": "aria-allowed-attr",
+              "data": [
+                "aria-selected=\"false\""
+              ],
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "ARIA attribute is not allowed: aria-selected=\"false\""
+            }
+          ],
+          "none": [],
+          "impact": "critical",
+          "html": "<a class=\"nav-link dropdown-toggle item\" href=\"#\" role=\"button\" data-bs-toggle=\"dropdown\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-selected=\"false\">News &amp; Media\n\t\t\t\t\t</a>",
+          "target": [
+            ".nav-item.dropdown.position-static:nth-child(6) > .nav-link.dropdown-toggle[href=\"#\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+        },
+        {
+          "any": [],
+          "all": [
+            {
+              "id": "aria-allowed-attr",
+              "data": [
+                "aria-selected=\"false\""
+              ],
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "ARIA attribute is not allowed: aria-selected=\"false\""
+            }
+          ],
+          "none": [],
+          "impact": "critical",
+          "html": "<a href=\"javascript:void(0)\" role=\"button\" aria-label=\"Click to hear text to speech\" aria-selected=\"false\"></a>",
+          "target": [
+            "#navbarText > .speech-icon > a[aria-label=\"Click to hear text to speech\"][href=\"javascript:void(0)\"][role=\"button\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+        },
+        {
+          "any": [],
+          "all": [
+            {
+              "id": "aria-allowed-attr",
+              "data": [
+                "aria-selected=\"false\""
+              ],
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "ARIA attribute is not allowed: aria-selected=\"false\""
+            }
+          ],
+          "none": [],
+          "impact": "critical",
+          "html": "<a id=\"switch-contrast\" href=\"javascript:void(0)\" role=\"button\" aria-label=\"Click to switch contrast\" aria-selected=\"false\"></a>",
+          "target": [
+            "#switch-contrast"
+          ],
+          "failureSummary": "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+        },
+        {
+          "any": [],
+          "all": [
+            {
+              "id": "aria-allowed-attr",
+              "data": [
+                "aria-selected=\"false\""
+              ],
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "ARIA attribute is not allowed: aria-selected=\"false\""
+            }
+          ],
+          "none": [],
+          "impact": "critical",
+          "html": "<button class=\"search-icon\" aria-label=\"Search\" aria-selected=\"false\"></button>",
+          "target": [
+            "#search-block-form > .js-form-type-search.form-item-keys.js-form-item-keys > .input-holder > .search-icon[aria-label=\"Search\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+        },
+        {
+          "any": [],
+          "all": [
+            {
+              "id": "aria-allowed-attr",
+              "data": [
+                "aria-selected=\"false\""
+              ],
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "ARIA attribute is not allowed: aria-selected=\"false\""
+            }
+          ],
+          "none": [],
+          "impact": "critical",
+          "html": "<a href=\"javascript:void(0)\" class=\"close serachbtnToggle\" role=\"button\" aria-label=\"Close\" aria-selected=\"false\">\n\t\t\t\t\t\t</a>",
+          "target": [
+            ".close.serachbtnToggle[aria-label=\"Close\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+        }
+      ]
+    },
+    {
+      "id": "aria-required-attr",
+      "impact": "critical",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2"
+      ],
+      "description": "Ensure elements with ARIA roles have all required ARIA attributes",
+      "help": "Required ARIA attributes must be provided",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-required-attr?application=playwright",
+      "nodes": [
+        {
+          "any": [
+            {
+              "id": "aria-required-attr",
+              "data": [
+                "aria-level"
+              ],
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Required ARIA attribute not present: aria-level"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "critical",
+          "html": "<div class=\"subscribe-title\" role=\"heading\">Subscribe to our news alerts</div>",
+          "target": [
+            ".subscribe.subscriptions_block.d-md-block > .subscribe-title[role=\"heading\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Required ARIA attribute not present: aria-level"
+        },
+        {
+          "any": [
+            {
+              "id": "aria-required-attr",
+              "data": [
+                "aria-level"
+              ],
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Required ARIA attribute not present: aria-level"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "critical",
+          "html": "<div class=\"footer-nav-title\" role=\"heading\"><a href=\"/about\" data-drupal-link-system-path=\"node/166\">About</a></div>",
+          "target": [
+            ".col-lg-3.col-md-6.col-12:nth-child(1) > .footer-wrap > .footer-nav-title[role=\"heading\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Required ARIA attribute not present: aria-level"
+        },
+        {
+          "any": [
+            {
+              "id": "aria-required-attr",
+              "data": [
+                "aria-level"
+              ],
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Required ARIA attribute not present: aria-level"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "critical",
+          "html": "<div class=\"footer-nav-title\" role=\"heading\"><a href=\"/sustainability\" data-drupal-link-system-path=\"node/117\">Sustainability</a></div>",
+          "target": [
+            ".col-lg-3.col-md-6.col-12:nth-child(2) > .footer-wrap:nth-child(1) > .footer-nav-title[role=\"heading\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Required ARIA attribute not present: aria-level"
+        },
+        {
+          "any": [
+            {
+              "id": "aria-required-attr",
+              "data": [
+                "aria-level"
+              ],
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Required ARIA attribute not present: aria-level"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "critical",
+          "html": "<div class=\"footer-nav-title\" role=\"heading\"><a href=\"/businesses\" data-drupal-link-system-path=\"node/136\">Businesses</a></div>",
+          "target": [
+            ".col-lg-3.col-md-6.col-12:nth-child(2) > .footer-wrap:nth-child(2) > .footer-nav-title[role=\"heading\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Required ARIA attribute not present: aria-level"
+        },
+        {
+          "any": [
+            {
+              "id": "aria-required-attr",
+              "data": [
+                "aria-level"
+              ],
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Required ARIA attribute not present: aria-level"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "critical",
+          "html": "<div class=\"footer-nav-title\" role=\"heading\"><a href=\"/eb2b\" data-drupal-link-system-path=\"node/348\">eB2B</a></div>",
+          "target": [
+            ".col-lg-3.col-md-6.col-12:nth-child(2) > .footer-wrap:nth-child(3) > .footer-nav-title[role=\"heading\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Required ARIA attribute not present: aria-level"
+        },
+        {
+          "any": [
+            {
+              "id": "aria-required-attr",
+              "data": [
+                "aria-level"
+              ],
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Required ARIA attribute not present: aria-level"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "critical",
+          "html": "<div class=\"footer-nav-title\" role=\"heading\"><a href=\"/investors/investor-relations\" data-drupal-link-system-path=\"node/295\">Investors</a></div>",
+          "target": [
+            ".col-lg-3.col-md-6.col-12:nth-child(3) > .footer-wrap:nth-child(1) > .footer-nav-title[role=\"heading\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Required ARIA attribute not present: aria-level"
+        },
+        {
+          "any": [
+            {
+              "id": "aria-required-attr",
+              "data": [
+                "aria-level"
+              ],
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Required ARIA attribute not present: aria-level"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "critical",
+          "html": "<div class=\"footer-nav-title\" role=\"heading\"><a href=\"/news-media\" data-drupal-link-system-path=\"node/235\">News &amp; Media</a></div>",
+          "target": [
+            ".col-lg-3.col-md-6.col-12:nth-child(3) > .footer-wrap:nth-child(2) > .footer-nav-title[role=\"heading\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Required ARIA attribute not present: aria-level"
+        },
+        {
+          "any": [
+            {
+              "id": "aria-required-attr",
+              "data": [
+                "aria-level"
+              ],
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Required ARIA attribute not present: aria-level"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "critical",
+          "html": "<div class=\"footer-nav-title\" role=\"heading\"><a href=\"/careers\" data-drupal-link-system-path=\"node/138\">Careers</a></div>",
+          "target": [
+            ".col-lg-3.col-md-6.col-12:nth-child(3) > .footer-wrap:nth-child(3) > .footer-nav-title[role=\"heading\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Required ARIA attribute not present: aria-level"
+        },
+        {
+          "any": [
+            {
+              "id": "aria-required-attr",
+              "data": [
+                "aria-level"
+              ],
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Required ARIA attribute not present: aria-level"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "critical",
+          "html": "<div class=\"footer-nav-title\" role=\"heading\"><span>Quick Links</span></div>",
+          "target": [
+            ".col-lg-3.col-md-6.col-12:nth-child(4) > .footer-wrap:nth-child(1) > .footer-nav-title[role=\"heading\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Required ARIA attribute not present: aria-level"
+        }
+      ]
+    },
+    {
+      "id": "aria-required-children",
+      "impact": "critical",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1"
+      ],
+      "description": "Ensure elements with an ARIA role that require child roles contain them",
+      "help": "Certain ARIA roles must contain particular children",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-required-children?application=playwright",
+      "nodes": [
+        {
+          "any": [
+            {
+              "id": "aria-required-children",
+              "data": {
+                "messageKey": "unallowed",
+                "values": "li[tabindex]"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"tab-link current aos-init\" data-tab=\"tab-11\" data-aos=\"fade-right\" data-aos-duration=\"500\"><a role=\"tab\" id=\"tab-Sustainability\" href=\"javascript:void(0)\" aria-label=\"Sustainability\" aria-controls=\"tab-11\">Sustainability</a></li>",
+                  "target": [
+                    "li[data-tab=\"tab-11\"]"
+                  ]
+                },
+                {
+                  "html": "<li class=\"tab-link aos-init\" data-tab=\"tab-12\" data-aos=\"fade-right\" data-aos-duration=\"1000\"><a role=\"tab\" id=\"tab-Innovation\" href=\"javascript:void(0)\" aria-label=\"Innovation\" aria-controls=\"tab-12\">Innovation</a></li>",
+                  "target": [
+                    "li[data-tab=\"tab-12\"]"
+                  ]
+                },
+                {
+                  "html": "<li class=\"tab-link aos-init\" data-tab=\"tab-13\" data-aos=\"fade-right\" data-aos-duration=\"1500\"><a role=\"tab\" id=\"tab-Our Impact\" href=\"javascript:void(0)\" aria-label=\"Our Impact\" aria-controls=\"tab-13\">Our Impact</a></li>",
+                  "target": [
+                    "li[data-tab=\"tab-13\"]"
+                  ]
+                }
+              ],
+              "impact": "critical",
+              "message": "Element has children which are not allowed: li[tabindex]"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "critical",
+          "html": "<ul class=\"story\" role=\"tablist\">",
+          "target": [
+            ".story"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has children which are not allowed: li[tabindex]"
+        }
+      ]
+    },
+    {
+      "id": "aria-required-parent",
+      "impact": "critical",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1"
+      ],
+      "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+      "help": "Certain ARIA roles must be contained by particular parents",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-required-parent?application=playwright",
+      "nodes": [
+        {
+          "any": [
+            {
+              "id": "aria-required-parent",
+              "data": [
+                "tablist"
+              ],
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Required ARIA parent role not present: tablist"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "critical",
+          "html": "<a role=\"tab\" id=\"tab-Sustainability\" href=\"javascript:void(0)\" aria-label=\"Sustainability\" aria-controls=\"tab-11\">Sustainability</a>",
+          "target": [
+            "#tab-Sustainability"
+          ],
+          "failureSummary": "Fix any of the following:\n  Required ARIA parent role not present: tablist"
+        },
+        {
+          "any": [
+            {
+              "id": "aria-required-parent",
+              "data": [
+                "tablist"
+              ],
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Required ARIA parent role not present: tablist"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "critical",
+          "html": "<a role=\"tab\" id=\"tab-Innovation\" href=\"javascript:void(0)\" aria-label=\"Innovation\" aria-controls=\"tab-12\">Innovation</a>",
+          "target": [
+            "#tab-Innovation"
+          ],
+          "failureSummary": "Fix any of the following:\n  Required ARIA parent role not present: tablist"
+        },
+        {
+          "any": [
+            {
+              "id": "aria-required-parent",
+              "data": [
+                "tablist"
+              ],
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Required ARIA parent role not present: tablist"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "critical",
+          "html": "<a role=\"tab\" id=\"tab-Our Impact\" href=\"javascript:void(0)\" aria-label=\"Our Impact\" aria-controls=\"tab-13\">Our Impact</a>",
+          "target": [
+            "#tab-Our\\ Impact"
+          ],
+          "failureSummary": "Fix any of the following:\n  Required ARIA parent role not present: tablist"
+        }
+      ]
+    },
+    {
+      "id": "aria-roles",
+      "impact": "critical",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2"
+      ],
+      "description": "Ensure all elements with a role attribute use a valid value",
+      "help": "ARIA roles used must conform to valid values",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-roles?application=playwright",
+      "nodes": [
+        {
+          "any": [],
+          "all": [],
+          "none": [
+            {
+              "id": "invalidrole",
+              "data": [
+                "header"
+              ],
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Role must be one of the valid ARIA roles: header"
+            }
+          ],
+          "impact": "critical",
+          "html": "<header role=\"header\" class=\"home-header\" id=\"main-navigation\">",
+          "target": [
+            "#main-navigation"
+          ],
+          "failureSummary": "Fix all of the following:\n  Role must be one of the valid ARIA roles: header"
+        },
+        {
+          "any": [],
+          "all": [],
+          "none": [
+            {
+              "id": "invalidrole",
+              "data": [
+                "reliance-logo"
+              ],
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Role must be one of the valid ARIA roles: reliance-logo"
+            }
+          ],
+          "impact": "critical",
+          "html": "<a class=\"navbar-brand\" href=\"/\" role=\"reliance-logo\" aria-current=\"page\">",
+          "target": [
+            ".navbar-brand[role=\"reliance-logo\"][aria-current=\"page\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Role must be one of the valid ARIA roles: reliance-logo"
+        },
+        {
+          "any": [],
+          "all": [],
+          "none": [
+            {
+              "id": "invalidrole",
+              "data": [
+                "corporate-video"
+              ],
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Role must be one of the valid ARIA roles: corporate-video"
+            }
+          ],
+          "impact": "critical",
+          "html": "<section class=\"video-block\" role=\"corporate-video\">",
+          "target": [
+            ".video-block"
+          ],
+          "failureSummary": "Fix all of the following:\n  Role must be one of the valid ARIA roles: corporate-video"
+        },
+        {
+          "any": [],
+          "all": [],
+          "none": [
+            {
+              "id": "invalidrole",
+              "data": [
+                "reliance-logo"
+              ],
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Role must be one of the valid ARIA roles: reliance-logo"
+            }
+          ],
+          "impact": "critical",
+          "html": "<a class=\"navbar-brand\" href=\"/\" role=\"reliance-logo\">\n\t\t\t\t\t\t\t\t<img src=\"https://rilstaticasset.akamaized.net/sites/default/files/2022-09/logo-ft.png\" class=\"img-fluid logo logo-hide\" alt=\"Reliance Industries Limited\">\n\n\n\t\t\t\t\t\t\t</a>",
+          "target": [
+            ".footer-logo.d-md-block.d-none > .navbar-brand[role=\"reliance-logo\"][href=\"/\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Role must be one of the valid ARIA roles: reliance-logo"
+        }
+      ]
+    },
+    {
+      "id": "listitem",
+      "impact": "serious",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1"
+      ],
+      "description": "Ensure <li> elements are used semantically",
+      "help": "<li> elements must be contained in a <ul> or <ol>",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/listitem?application=playwright",
+      "nodes": [
+        {
+          "any": [
+            {
+              "id": "listitem",
+              "data": {
+                "messageKey": "roleNotValid"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "List item parent element has a role that is not role=\"list\""
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"nav-item dropdown\">",
+          "target": [
+            ".top-menu > .text-end.m-0.p-0 > .nav-item.dropdown"
+          ],
+          "failureSummary": "Fix any of the following:\n  List item parent element has a role that is not role=\"list\""
+        },
+        {
+          "any": [
+            {
+              "id": "listitem",
+              "data": {
+                "messageKey": "roleNotValid"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "List item parent element has a role that is not role=\"list\""
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li>",
+          "target": [
+            ".top-menu > .text-end.m-0.p-0 > li:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  List item parent element has a role that is not role=\"list\""
+        },
+        {
+          "any": [
+            {
+              "id": "listitem",
+              "data": {
+                "messageKey": "roleNotValid"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "List item parent element has a role that is not role=\"list\""
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li>",
+          "target": [
+            ".top-menu > .text-end.m-0.p-0 > li:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  List item parent element has a role that is not role=\"list\""
+        },
+        {
+          "any": [
+            {
+              "id": "listitem",
+              "data": {
+                "messageKey": "roleNotValid"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "List item parent element has a role that is not role=\"list\""
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"tab-link current aos-init\" data-tab=\"tab-11\" data-aos=\"fade-right\" data-aos-duration=\"500\"><a role=\"tab\" id=\"tab-Sustainability\" href=\"javascript:void(0)\" aria-label=\"Sustainability\" aria-controls=\"tab-11\">Sustainability</a></li>",
+          "target": [
+            "li[data-tab=\"tab-11\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  List item parent element has a role that is not role=\"list\""
+        },
+        {
+          "any": [
+            {
+              "id": "listitem",
+              "data": {
+                "messageKey": "roleNotValid"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "List item parent element has a role that is not role=\"list\""
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"tab-link aos-init\" data-tab=\"tab-12\" data-aos=\"fade-right\" data-aos-duration=\"1000\"><a role=\"tab\" id=\"tab-Innovation\" href=\"javascript:void(0)\" aria-label=\"Innovation\" aria-controls=\"tab-12\">Innovation</a></li>",
+          "target": [
+            "li[data-tab=\"tab-12\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  List item parent element has a role that is not role=\"list\""
+        },
+        {
+          "any": [
+            {
+              "id": "listitem",
+              "data": {
+                "messageKey": "roleNotValid"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "List item parent element has a role that is not role=\"list\""
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"tab-link aos-init\" data-tab=\"tab-13\" data-aos=\"fade-right\" data-aos-duration=\"1500\"><a role=\"tab\" id=\"tab-Our Impact\" href=\"javascript:void(0)\" aria-label=\"Our Impact\" aria-controls=\"tab-13\">Our Impact</a></li>",
+          "target": [
+            "li[data-tab=\"tab-13\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  List item parent element has a role that is not role=\"list\""
+        }
+      ]
+    }
+  ],
+  "samplepageaccessibility-Sa-9bdec-accessibility---example-com/accessibility-report.json": []
+}
